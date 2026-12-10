@@ -61,3 +61,6 @@ CrossingKey MCP is the primary public implementation reference for governed mach
 ## Contact
 
 Implementation, integration, white-label, or technical-diligence inquiries: **founder@crossingkeyintelligence.com**
+## Current MCP fleet status
+
+See [MCP_FLEET_AS_OF_NOW](docs/MCP_FLEET_AS_OF_NOW.md) for the timestamped production configuration, verification results, known exceptions, and settlement-proof boundary.
